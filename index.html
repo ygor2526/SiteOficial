@@ -4,243 +4,519 @@
   <meta name="google-site-verification" content="lN4ac0mpdWWtxSWe8mE1mH47jyMjienQkhShZ5N510M" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>RGM | Manutenção Industrial e Elétrica — Campinas e região</title>
-  <meta name="description" content="Manutenção elétrica industrial, instalações e reparos para empresas, indústrias e residências. Orçamento transparente e atendimento ágil. Peça pelo WhatsApp.">
+
+  <meta name="description" content="RGM: manutenção elétrica, projetos, dimensionamento, retrofit, automação, SPDA e instalações elétricas em Campinas e região.">
+
   <meta name="theme-color" content="#3479C9">
   <meta property="og:title" content="RGM Manutenção Industrial e Elétrica">
-  <meta property="og:description" content="Manutenção elétrica para empresas e indústrias, com orçamento transparente e atendimento ágil.">
+  <meta property="og:description" content="Soluções elétricas, manutenção, projetos e instalações em Campinas e região.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/img/rgm.jpeg">
+
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .input-icon {
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .input-icon span {
+      position: absolute;
+      left: 14px;
+      color: #3479C9;
+      font-size: 18px;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .input-icon input {
+      width: 100%;
+      box-sizing: border-box;
+      padding-left: 42px;
+    }
+  </style>
+
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Electrician",
     "name": "RGM Manutenção Industrial",
-    "description": "Manutenção elétrica industrial, instalações e reparos.",
+    "description": "Manutenção elétrica, projetos, dimensionamento, retrofit e automação.",
     "telephone": "+5519999681273",
     "areaServed": "Campinas e região, SP"
   }
   </script>
 </head>
+
 <body>
-  <a class="skip" href="#servicos">Ir para o conteúdo</a>
 
-  <header>
-    <div class="container nav">
-      <a class="logo" href="#inicio"><span class="logo-mark">ϟ</span> RGM</a>
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#servicos">Serviços</a>
-        <a href="#empresas">Para empresas</a>
-        <a href="#faq">Dúvidas</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <a class="button" href="#contato">Solicitar orçamento</a>
+<a class="skip" href="#servicos">Ir para o conteúdo</a>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#inicio"><span class="logo-mark">ϟ</span> RGM</a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#empresas">Para empresas</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="button" href="#contato">Solicitar orçamento</a>
+  </div>
+</header>
+
+<main>
+
+<!-- INÍCIO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Soluções elétricas e manutenção industrial</span>
+
+      <h1>Sua operação não pode parar. <span>A elétrica também não.</span></h1>
+
+      <p class="hero-copy">
+        Soluções em instalações elétricas, manutenção, projetos e automação
+        para indústrias, empresas, comércios e residências.
+        Segurança, qualidade e flexibilidade nos prazos.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button" href="#contato">Peça seu orçamento</a>
+        <a class="button secondary" href="#servicos">Conheça os serviços</a>
+      </div>
+
+      <div class="trust">
+        <span>✓ <strong>Atendimento ágil</strong></span>
+        <span>✓ <strong>Profissional qualificado</strong></span>
+        <span>✓ <strong>Flexibilidade nos prazos</strong></span>
+      </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">Manutenção elétrica industrial</span>
-          <h1>Sua operação não pode parar. <span>A elétrica também não.</span></h1>
-          <p class="hero-copy">Manutenção, instalação e reparos elétricos para indústrias, empresas e residências, com orçamento claro e serviço bem-feito.</p>
-          <div class="hero-actions">
-            <a class="button" href="#contato">Peça seu orçamento</a>
-            <a class="button secondary" href="#servicos">Conheça os serviços</a>
-          </div>
-          <div class="trust">
-            <span>✓ <strong>Atendimento ágil</strong></span>
-            <span>✓ <strong>Profissional qualificado</strong></span>
-            <span>✓ <strong>Orçamento sem surpresas</strong></span>
-          </div>
-        </div>
-        <div class="visual">
-          <div class="visual-card">
-            <img src="assets/img/rgm.jpeg" alt="Logotipo RGM Manutenção Industrial, com chave inglesa e chave de fenda sobre uma engrenagem" width="460" height="370">
-          </div>
-          <div class="floating-note">⚡ Serviço confiável<small>Do diagnóstico à solução</small></div>
-        </div>
+    <div class="visual">
+      <div class="visual-card">
+        <img src="assets/img/rgm.jpeg"
+          alt="Logotipo RGM Manutenção Industrial"
+          width="460" height="370">
       </div>
-    </section>
 
-    <section class="section tinted" id="servicos">
-      <div class="container">
-        <div class="section-heading">
-          <h2>O que a RGM faz pela sua instalação.</h2>
-          <p>Atendimento industrial, comercial e residencial, com foco em segurança e acabamento cuidadoso.</p>
-        </div>
-        <div class="cards six">
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">⚙</div>
-            <h3>Manutenção industrial</h3>
-            <p>Manutenção preventiva e corretiva de painéis, motores e circuitos para reduzir paradas.</p>
-          </article>
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">⚡</div>
-            <h3>Reparos e emergências</h3>
-            <p>Identificação de falhas, curtos e quedas de energia, com correção segura.</p>
-          </article>
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">⌂</div>
-            <h3>Instalações elétricas</h3>
-            <p>Instalação e reforma de circuitos, tomadas e quadros elétricos.</p>
-          </article>
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">▤</div>
-            <h3>Quadros e painéis</h3>
-            <p>Montagem, organização e adequação de quadros de distribuição e comando.</p>
-          </article>
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">◉</div>
-            <h3>Iluminação eficiente</h3>
-            <p>Projetos e instalação de iluminação funcional para galpões, lojas e escritórios.</p>
-          </article>
-          <article class="service-card">
-            <div class="icon" aria-hidden="true">✔</div>
-            <h3>Vistoria e adequação</h3>
-            <p>Inspeção da instalação e recomendação do que realmente precisa ser corrigido.</p>
-          </article>
-        </div>
+      <div class="floating-note">
+        ⚡ Serviço confiável
+        <small>Do diagnóstico à solução</small>
       </div>
-    </section>
-
-    <section class="section" id="empresas">
-      <div class="container">
-        <div class="b2b">
-          <div>
-            <span class="eyebrow">Atendimento para empresas</span>
-            <h2>Um eletricista de confiança para a sua empresa.</h2>
-            <p>Contrate por serviço avulso ou mantenha a RGM como parceira fixa da sua manutenção elétrica.</p>
-            <a class="button secondary" href="#contato">Falar sobre contrato</a>
-          </div>
-          <ul>
-            <li>Contrato de manutenção periódica<small>Visitas programadas para prevenir falhas.</small></li>
-            <li>Nota fiscal e orçamento por escrito<small>Tudo combinado antes de começar.</small></li>
-            <li>Relatório do serviço executado<small>Você sabe o que foi feito e o que ainda precisa de atenção.</small></li>
-            <li>Atendimento prioritário<small>Resposta rápida quando a operação depende da elétrica.</small></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section tinted" id="processo">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Como funciona.</h2>
-          <p>Do primeiro contato ao serviço entregue, em quatro passos.</p>
-        </div>
-        <ol class="steps">
-          <li><h3>Você conta o problema</h3><p>Pelo WhatsApp ou pelo formulário abaixo.</p></li>
-          <li><h3>Avaliamos o local</h3><p>Visita ou análise por fotos, conforme o caso.</p></li>
-          <li><h3>Orçamento claro</h3><p>Valor e prazo combinados antes de começar.</p></li>
-          <li><h3>Serviço executado</h3><p>Instalação testada e entregue com cuidado.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="container about-grid">
-        <div class="about-art">
-          <img src="assets/img/imagemInicial.jpeg" alt="Emblema com chave inglesa, chave de fenda e raio sobre engrenagem" loading="lazy">
-        </div>
-        <div class="about-copy">
-          <span class="eyebrow">Por que escolher a RGM?</span>
-          <h2>Trabalho bem-feito. Sem surpresas.</h2>
-          <p>Elétrica exige confiança. Por isso, explicamos cada etapa, recomendamos só o que é necessário e cuidamos de cada detalhe do serviço.</p>
-          <div class="checks">
-            <span>Orçamento transparente</span>
-            <span>Foco em segurança</span>
-            <span>Atendimento pontual</span>
-            <span>Acabamento cuidadoso</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section tinted" id="faq">
-      <div class="container">
-        <div class="section-heading center">
-          <h2>Dúvidas frequentes.</h2>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>Vocês atendem empresas e indústrias?</summary>
-            <p>Sim. Atendemos indústrias, comércios e residências, em serviços avulsos ou com contrato de manutenção.</p>
-          </details>
-          <details>
-            <summary>Como peço um orçamento?</summary>
-            <p>Chame no WhatsApp ou preencha o formulário abaixo. Descreva o problema e, se puder, envie fotos.</p>
-          </details>
-          <details>
-            <summary>Emitem nota fiscal?</summary>
-            <p>Sim, emitimos nota fiscal dos serviços prestados para empresas.</p>
-          </details>
-          <details>
-            <summary>Quais regiões vocês atendem?</summary>
-            <p>Campinas e cidades próximas. Fale com a gente para confirmar o atendimento no seu endereço.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contato">
-      <div class="container">
-        <div class="contact">
-          <div class="contact-info">
-            <h2>Precisa de um eletricista?</h2>
-            <p>Conte o que você precisa e vamos encontrar a melhor solução. A mensagem abre direto no nosso WhatsApp.</p>
-            <div class="tags"><span>Resposta ágil</span><span>Orçamento sem compromisso</span></div>
-          </div>
-          <form class="contact-form" id="form-whats">
-            <label>Seu nome
-              <input name="nome" required autocomplete="name">
-            </label>
-            <label>Empresa (opcional)
-              <input name="empresa" autocomplete="organization">
-            </label>
-            <label>Tipo de serviço
-              <select name="servico">
-                <option>Manutenção industrial</option>
-                <option>Reparo ou emergência</option>
-                <option>Instalação elétrica</option>
-                <option>Quadros e painéis</option>
-                <option>Iluminação</option>
-                <option>Contrato de manutenção</option>
-                <option>Outro</option>
-              </select>
-            </label>
-            <label>O que você precisa?
-              <textarea name="mensagem" required></textarea>
-            </label>
-            <button class="button" type="submit">Enviar pelo WhatsApp</button>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-row">
-      <a class="logo" href="#inicio"><span class="logo-mark">ϟ</span> RGM</a>
-      <p>RGM Reverson Martins — Manutenção Industrial</p>
-      <p>Atendimento industrial, comercial e residencial</p>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <a class="whatsapp-float" href="https://wa.me/5519999681273?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">💬 <span>WhatsApp</span></a>
+<!-- SERVIÇOS -->
+<section class="section tinted" id="servicos">
+  <div class="container">
 
-  <script>
-    document.getElementById('form-whats').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = new FormData(e.target);
-      var txt = 'Olá, meu nome é ' + f.get('nome') +
-        (f.get('empresa') ? ' (' + f.get('empresa') + ')' : '') +
-        '. Serviço: ' + f.get('servico') + '. ' + f.get('mensagem');
-      window.open('https://wa.me/5519999681273?text=' + encodeURIComponent(txt), '_blank', 'noopener');
-    });
-  </script>
+    <div class="section-heading">
+      <h2>Soluções completas para sua instalação.</h2>
+      <p>
+        Serviços elétricos especializados, com foco em segurança,
+        eficiência e qualidade.
+      </p>
+    </div>
+
+    <div class="cards six">
+
+      <article class="service-card">
+        <div class="icon">⚙</div>
+        <h3>Manutenção industrial</h3>
+        <p>Manutenção preventiva e corretiva de painéis, motores e circuitos elétricos.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">⚡</div>
+        <h3>Projetos e dimensionamento</h3>
+        <p>Elaboração de projetos elétricos e dimensionamento de instalações conforme as necessidades de cada cliente.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">⌂</div>
+        <h3>Instalações elétricas</h3>
+        <p>Instalação, reforma e adequação de circuitos, tomadas e quadros elétricos.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">▤</div>
+        <h3>Retrofit e adequações</h3>
+        <p>Modernização de instalações e equipamentos elétricos, buscando mais segurança e eficiência.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">◉</div>
+        <h3>Automação elétrica</h3>
+        <p>Soluções de automação para melhorar o controle e o funcionamento dos processos.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">✔</div>
+        <h3>Normas e segurança</h3>
+        <p>Adequações e serviços relacionados às normas NR-10, NR-12 e sistemas SPDA.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">📋</div>
+        <h3>Projetos e laudos</h3>
+        <p>Elaboração de projetos técnicos, inspeções e laudos elétricos conforme o escopo contratado.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">🔋</div>
+        <h3>Instalação de baterias</h3>
+        <p>Instalação de sistemas de baterias elétricas e soluções de armazenamento de energia.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">🔧</div>
+        <h3>Reparos e emergências</h3>
+        <p>Identificação de falhas, curtos e problemas elétricos, com correção segura.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EMPRESAS -->
+<section class="section" id="empresas">
+  <div class="container">
+
+    <div class="b2b">
+      <div>
+        <span class="eyebrow">Atendimento especializado</span>
+
+        <h2>Uma parceria de confiança para sua empresa.</h2>
+
+        <p>
+          A RGM oferece soluções elétricas para diferentes necessidades,
+          desde pequenos reparos até projetos e manutenções completas.
+        </p>
+
+        <a class="button secondary" href="#contato">Solicitar atendimento</a>
+      </div>
+
+      <ul>
+        <li>
+          Manutenção preventiva e corretiva
+          <small>Serviços programados para evitar falhas e paradas.</small>
+        </li>
+
+        <li>
+          Projetos e dimensionamento
+          <small>Soluções planejadas de acordo com cada instalação.</small>
+        </li>
+
+        <li>
+          Segurança e adequação
+          <small>Serviços relacionados às normas NR-10, NR-12 e SPDA.</small>
+        </li>
+
+        <li>
+          Flexibilidade nos prazos
+          <small>Planejamento de atendimento conforme a necessidade do cliente.</small>
+        </li>
+
+        <li>
+          Projetos e laudos técnicos
+          <small>Documentação técnica conforme o serviço contratado.</small>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="section tinted" id="processo">
+  <div class="container">
+
+    <div class="section-heading">
+      <h2>Como funciona.</h2>
+      <p>Do primeiro contato ao serviço entregue, em quatro passos.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h3>Você conta o que precisa</h3>
+        <p>Entre em contato pelo WhatsApp ou e-mail.</p>
+      </li>
+
+      <li>
+        <h3>Avaliamos a necessidade</h3>
+        <p>Fazemos uma análise do local e do serviço solicitado.</p>
+      </li>
+
+      <li>
+        <h3>Apresentamos o projeto</h3>
+        <p>Orçamento, planejamento e prazo combinados.</p>
+      </li>
+
+      <li>
+        <h3>Executamos o serviço</h3>
+        <p>Trabalho realizado com atenção à segurança e qualidade.</p>
+      </li>
+    </ol>
+
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="container about-grid">
+
+    <div class="about-art">
+      <img src="assets/img/imagemInicial.jpeg"
+        alt="Emblema RGM com ferramentas e engrenagem"
+        loading="lazy">
+    </div>
+
+    <div class="about-copy">
+      <span class="eyebrow">Por que escolher a RGM?</span>
+
+      <h2>Trabalho bem-feito. Sem surpresas.</h2>
+
+      <p>
+        Elétrica exige confiança. Por isso, buscamos oferecer
+        soluções adequadas para cada necessidade, com transparência,
+        segurança e compromisso com o cliente.
+      </p>
+
+      <div class="checks">
+        <span>Orçamento transparente</span>
+        <span>Foco em segurança</span>
+        <span>Flexibilidade nos prazos</span>
+        <span>Atendimento personalizado</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section tinted" id="faq">
+  <div class="container">
+
+    <div class="section-heading center">
+      <h2>Dúvidas frequentes.</h2>
+    </div>
+
+    <div class="faq">
+
+      <details>
+        <summary>Vocês atendem somente indústrias?</summary>
+        <p>
+          Não! Atendemos indústrias, empresas, comércios, condomínios
+          e residências, oferecendo soluções elétricas de acordo
+          com a necessidade de cada cliente.
+        </p>
+      </details>
+
+      <details>
+        <summary>Quais serviços a RGM oferece?</summary>
+        <p>
+          Trabalhamos com manutenção preventiva e corretiva,
+          projetos elétricos, dimensionamento, retrofit, automação,
+          instalações, adequações, SPDA, laudos e instalação de baterias elétricas.
+        </p>
+      </details>
+
+      <details>
+        <summary>Vocês trabalham conforme as normas NR-10 e NR-12?</summary>
+        <p>
+          Sim. Oferecemos serviços de adequação e soluções relacionadas
+          às normas NR-10 e NR-12, além de serviços relacionados
+          aos sistemas de proteção contra descargas atmosféricas (SPDA),
+          conforme o escopo contratado.
+        </p>
+      </details>
+
+      <details>
+        <summary>Vocês fazem projetos e laudos?</summary>
+        <p>
+          Sim! Oferecemos elaboração de projetos e laudos técnicos
+          conforme a necessidade e as características de cada instalação.
+        </p>
+      </details>
+
+      <details>
+        <summary>Quais regiões vocês atendem?</summary>
+        <p>
+          Atendemos Campinas e região, no estado de São Paulo.
+          Entre em contato para consultar a disponibilidade
+          para sua cidade.
+        </p>
+      </details>
+
+      <details>
+        <summary>Os prazos de atendimento são flexíveis?</summary>
+        <p>
+          Sim! Buscamos oferecer flexibilidade nos prazos,
+          de acordo com a necessidade do cliente e a complexidade
+          do serviço.
+        </p>
+      </details>
+
+      <details>
+        <summary>Como posso solicitar um orçamento?</summary>
+        <p>
+          Você pode entrar em contato pelo WhatsApp ou pelo e-mail.
+          Conte o que precisa e nossa equipe poderá orientar
+          sobre a melhor solução.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato">
+  <div class="container">
+
+    <div class="contact">
+
+      <div class="contact-info">
+        <h2>Precisa de uma solução elétrica?</h2>
+
+        <p>
+          Conte o que você precisa! A RGM está pronta para encontrar
+          a melhor solução para sua empresa, comércio ou residência.
+        </p>
+
+        <div class="tags">
+          <span>Campinas e região</span>
+          <span>Orçamento sem compromisso</span>
+          <span>Flexibilidade nos prazos</span>
+        </div>
+
+        <p>
+          <strong>WhatsApp:</strong>
+          (19) 99968-1273
+        </p>
+
+        <p>
+          <strong>E-mail:</strong>
+          <a href="mailto:reverson.marti@hotmail.com">
+            reverson.marti@hotmail.com
+          </a>
+        </p>
+      </div>
+
+      <form class="contact-form" id="form-whats">
+
+        <label>Seu nome
+          <input name="nome" required autocomplete="name">
+        </label>
+
+        <label>Seu e-mail
+          <div class="input-icon">
+            <span aria-hidden="true">✉</span>
+            <input
+              type="email"
+              name="email"
+              placeholder="Digite seu e-mail"
+              required
+              autocomplete="email">
+          </div>
+        </label>
+
+        <label>Empresa (opcional)
+          <input name="empresa" autocomplete="organization">
+        </label>
+
+        <label>Tipo de serviço
+          <select name="servico">
+            <option>Manutenção industrial</option>
+            <option>Dimensionamento e projetos</option>
+            <option>Retrofit e adequações</option>
+            <option>NR-10, NR-12 e SPDA</option>
+            <option>Manutenção preventiva</option>
+            <option>Automação elétrica</option>
+            <option>Projetos e laudos</option>
+            <option>Instalação de baterias elétricas</option>
+            <option>Instalação elétrica</option>
+            <option>Reparos e emergências</option>
+            <option>Outro</option>
+          </select>
+        </label>
+
+        <label>O que você precisa?
+          <textarea name="mensagem" required></textarea>
+        </label>
+
+        <button class="button" type="submit">
+          Enviar pelo WhatsApp
+        </button>
+
+        <a class="button secondary"
+          href="mailto:reverson.marti@hotmail.com">
+          Enviar por e-mail
+        </a>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="container footer-row">
+
+    <a class="logo" href="#inicio">
+      <span class="logo-mark">ϟ</span> RGM
+    </a>
+
+    <p>RGM Reverson Martins — Manutenção Industrial</p>
+
+    <p>Atendimento em Campinas e região</p>
+
+  </div>
+</footer>
+
+<a class="whatsapp-float"
+  href="https://wa.me/5519999681273?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
+  target="_blank"
+  rel="noopener"
+  aria-label="Falar pelo WhatsApp">
+  💬 <span>WhatsApp</span>
+</a>
+
+<!-- SCRIPT DO WHATSAPP -->
+<script>
+  document.getElementById('form-whats').addEventListener('submit', function (e) {
+
+    e.preventDefault();
+
+    var f = new FormData(e.target);
+
+    var txt = 'Olá, meu nome é ' + f.get('nome') +
+      '. Meu e-mail: ' + f.get('email') +
+      (f.get('empresa') ? ' Empresa: ' + f.get('empresa') : '') +
+      '. Serviço: ' + f.get('servico') + '. ' +
+      f.get('mensagem');
+
+    window.open(
+      'https://wa.me/5519999681273?text=' + encodeURIComponent(txt),
+      '_blank',
+      'noopener'
+    );
+
+  });
+</script>
+
 </body>
 </html>
